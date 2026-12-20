@@ -1,40 +1,47 @@
-# Halo semuanya! Saya **Lord Rey** 👋
+# Lord Rey
 
-### 🚀 Full Stack & AI Engineer | 🔮 Vibe Coder
+Web Developer | Software Engineer | Indie Game Developer | Vibe Coder
 
-Saya adalah seorang developer yang berumur 13 tahun yang bergerak di persimpangan antara **Frontend, Backend, dan AI Engineering**. Sebagai seorang **Vibe Coder**, saya fokus pada kreativitas, eksekusi cepat, dan menyelaraskan teknologi modern untuk membangun produk yang inovatif dan berdampak.
-
----
-
-### 🧠 Tentang Saya
-- 🔭 **Sedang fokus pada:** Mengintegrasikan model AI (LLM/Agentic AI) ke dalam aplikasi web skala penuh.
-- 🌱 **Sedang mendalami:** Arsitektur AI tercanggih dan optimasi performa *full-stack*.
-- 🔮 **Vibe Coding Philosophy:** Coding bukan cuma soal mengetik baris kode, tapi tentang membangun solusi dengan ritme, intuisi, dan *vibes* teknologi terbaik.
-- 💬 **Tanya saya tentang:** React/Next.js, API Design, Prompt Engineering, dan otomatisasi berbasis AI.
+Halo, saya Lord Rey, developer berumur 13 tahun. Sehari-hari saya membangun aplikasi web, software, game indie 3D di Godot Engine, dan berbagai eksperimen tool berbasis AI.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+## Fokus Saat Ini
 
-#### 🎨 Frontend & Backend (Full Stack)
+- Membangun aplikasi web full-stack dengan Next.js, React, TypeScript, dan PostgreSQL.
+- Mengembangkan game indie 3D menggunakan Godot Engine dan GDScript.
+- Membuat developer tools dan bahasa pemrograman eksperimental dengan Python dan Rust.
+- Mengintegrasikan LLM dan agentic AI ke produk web, serta vibe coding untuk mempercepat iterasi dari ide ke produk jadi.
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-#### 🤖 AI Engineering & Vibe Coding
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
 ---
 
-### 📊 GitHub Stats
+## Proyek Pilihan
+
+| Proyek | Deskripsi | Stack | Live |
+| :--- | :--- | :--- | :--- |
+| [Ulanganku](https://github.com/Reyofficial77/Ulanganku) | Platform ulangan online untuk guru dan sekolah. Mendukung pembuatan soal dengan bantuan AI dan MCP, dan murid bisa langsung mengerjakan lewat tautan tanpa login. | TypeScript, Next.js | [myulangan.my.id](https://myulangan.my.id) |
+| [lampor](https://github.com/Reyofficial77/lampor) | *LAMPOR: Malam Jahanam*, game survival horror 3D bertema folklor Indonesia yang dibangun dengan Godot Engine. | GDScript, Godot | - |
+| [codeman](https://github.com/Reyofficial77/codeman) | Code editor berbasis web 3 panel untuk HTML, CSS, dan JavaScript dengan live preview dan URL permanen untuk berbagi kode. | TypeScript | [codeman.web.id](https://codeman.web.id) |
+| [nodelang](https://github.com/Reyofficial77/nodelang) | Bahasa pemrograman untuk membuat model 3D melalui kode. | Python, Rust | - |
+| [LearnGPT](https://github.com/Reyofficial77/LearnGPT) | Workspace belajar berbasis AI dengan Next.js, PostgreSQL, dan autentikasi OAuth. | TypeScript, Next.js | [learngpt.my.id](https://www.learngpt.my.id) |
+
+---
+
+## Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,nodejs,python,rust,godot,postgres,git,github,vscode,docker" alt="Tech Stack Lord Rey" />
+</p>
+
+| Bidang | Teknologi & Tools |
+| :--- | :--- |
+| Web & Backend | Next.js, React, TypeScript, Node.js, PostgreSQL |
+| Software & Game Dev | Python, Rust, Godot Engine (GDScript) |
+| AI & Workflow | OpenAI, Hugging Face, LangChain, Cursor, GitHub Copilot |
+
+---
+
+## GitHub Stats
 
 <p align="left">
   <img
@@ -51,15 +58,9 @@ Saya adalah seorang developer yang berumur 13 tahun yang bergerak di persimpanga
 
 ---
 
-### ⚡ Technologies I Use
+## Kontak & Sosial Media
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,nodejs,python,postgres,git,github,vscode,docker" alt="Technology Stack" />
-</p>
-
----
-
-### 🤝 Mari Terhubung!
-- 🎵 **Titok:** [@lordrey.id](https://tiktok.com/@lordrey.id)
-- 🌐 **Project Ulangan:** [ulanganku.vercel.app](https://ulanganku.vercel.app/)
-- 📧 **Email:** [lordreyy.id@gmail.com](mailto:lordreyy.id@gmail.com)
+- Instagram: [@USERNAME_IG](https://instagram.com/USERNAME_IG)
+- TikTok: [@lordrey.id](https://tiktok.com/@lordrey.id)
+- Website (Ulanganku): [myulangan.my.id](https://myulangan.my.id/)
+- Email: [lordreyy.id@gmail.com](mailto:lordreyy.id@gmail.com)
