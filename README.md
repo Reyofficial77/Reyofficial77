@@ -2,20 +2,20 @@
 
 Web Developer | Software Engineer | Indie Game Developer | Vibe Coder
 
-Halo, saya Lord Rey, developer berumur 13 tahun. Sehari-hari saya membangun aplikasi web, software, game indie 3D di Godot Engine, dan berbagai eksperimen tool berbasis AI.
+Halo, saya Lord Rey. Sehari-hari saya bikin aplikasi web, software, game indie 3D pakai Godot Engine, dan coba-coba bikin tool berbasis AI.
 
 ---
 
-## Fokus Saat Ini
+## Yang lagi saya kerjakan
 
-- Membangun aplikasi web full-stack dengan Next.js, React, TypeScript, dan PostgreSQL.
-- Mengembangkan game indie 3D menggunakan Godot Engine dan GDScript.
-- Membuat developer tools dan bahasa pemrograman eksperimental dengan Python dan Rust.
-- Mengintegrasikan LLM dan agentic AI ke produk web, serta vibe coding untuk mempercepat iterasi dari ide ke produk jadi.
+- Aplikasi web full-stack dengan Next.js, React, TypeScript, dan PostgreSQL.
+- Game indie 3D dengan Godot Engine dan GDScript.
+- Developer tools dan bahasa pemrograman eksperimental dengan Python dan Rust.
+- Memasang LLM dan agentic AI ke produk web. Saya juga pakai vibe coding supaya ide lebih cepat jadi produk.
 
 ---
 
-## Proyek Pilihan
+## Proyek pilihan
 
 | Proyek | Deskripsi | Stack | Live |
 | :--- | :--- | :--- | :--- |
@@ -58,9 +58,8 @@ Halo, saya Lord Rey, developer berumur 13 tahun. Sehari-hari saya membangun apli
 
 ---
 
-## Kontak & Sosial Media
+## Kontak
 
-- Instagram: [@USERNAME_IG](https://instagram.com/USERNAME_IG)
 - TikTok: [@lordrey.id](https://tiktok.com/@lordrey.id)
 - Website (Ulanganku): [myulangan.my.id](https://myulangan.my.id/)
 - Email: [lordreyy.id@gmail.com](mailto:lordreyy.id@gmail.com)
